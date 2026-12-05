@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>5x1 — Laboratório do Ricardinho</title>
+<style>
+:root{--bg:#09182a;--surface:#112840;--line:#33516e;--fg:#edf5ff;--muted:#afc6dc;--gold:#ffd34a;--blue:#4aabf0;--green:#45d7b2;--purple:#ba9bff;--orange:#f39b50}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#173c5b 0%,#09182a 55%,#06111e 100%);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--fg);min-height:100vh}.wrap{max-width:1150px;margin:auto;padding:28px 18px 50px}.eyebrow{color:var(--green);font-weight:800;letter-spacing:.14em;font-size:12px}h1{font-size:clamp(27px,4vw,44px);line-height:1.15;margin:8px 0 10px;letter-spacing:-.03em}.intro{color:var(--muted);max-width:830px;margin:0 0 22px}.top{display:flex;justify-content:space-between;gap:16px;align-items:start;flex-wrap:wrap}.pill{border:1px solid #5685a6;background:#153750;color:#e9f8ff;border-radius:100px;padding:7px 13px;font-size:13px;font-weight:750}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:22px 0 16px}.tab{cursor:pointer;border:1px solid #34536f;background:#122c46;border-radius:12px;color:#d9e8fa;padding:12px 10px;line-height:1.3;font-weight:750;min-height:64px;text-align:left}.tab:hover,.tab:focus-visible{border-color:#7cbee8}.tab.active{background:#ffd34a;color:#18263a;border-color:#ffeaa7;box-shadow:0 4px 18px #ffd34a2b}.dashboard{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(290px,1fr);gap:16px}.panel{border:1px solid var(--line);background:linear-gradient(150deg,#112d48,#0c2036);border-radius:18px;padding:17px;box-shadow:0 14px 38px #0002}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}h2{font-size:18px;letter-spacing:-.01em;margin:0}.small{font-size:12px;color:var(--muted)}#court{width:100%;height:auto;display:block;overflow:visible}.surface{fill:#d59656}.front-zone{fill:#e4ad71}.back-zone{fill:#c98749}.court-stroke{stroke:#fff;stroke-width:3;fill:none}.dash{stroke-dasharray:8 8}.net{stroke:#e6f6ff;stroke-width:7}.oppo{fill:#223b54;stroke:#365775;stroke-width:2}.player{transition:transform .85s cubic-bezier(.2,.7,.2,1)}.player circle{stroke:#ffffff;stroke-width:3}.player text{fill:#fff;text-anchor:middle;pointer-events:none}.player .initials{font-size:15px;font-weight:900}.player .person{font-size:11px;font-weight:800}.player .person tspan{text-anchor:middle}.player .pos{font-size:10px;fill:#071828;font-weight:900}.player .plate{fill:#e6f0fa;stroke:none}.player.setter circle{stroke:#fff0a3;stroke-width:4}.trail{fill:none;stroke:#ffe07b;stroke-width:4;stroke-dasharray:9 7;stroke-linecap:round;opacity:0;transition:opacity .3s}.trail.shown{opacity:1}.ball{transition:transform .8s ease,opacity .3s;opacity:0}.ball.active{opacity:1}.attacker-arrow{stroke:#b7f5d7;stroke-width:3;fill:none;stroke-dasharray:5 7;opacity:0;transition:opacity .4s}.attacker-arrow.shown{opacity:1}.info-title{font-size:21px;font-weight:900;margin:10px 0 6px}.description{color:#c9dded;margin:0 0 14px;min-height:76px}.steps{padding:0;list-style:none;margin:0;display:grid;gap:10px}.steps li{display:flex;gap:10px;align-items:flex-start}.number{display:inline-grid;place-items:center;background:#235478;flex:0 0 25px;width:25px;height:25px;border-radius:50%;font-size:12px;font-weight:900}.legend{display:flex;flex-wrap:wrap;gap:10px 15px;font-size:12px;margin-top:8px;color:#d7e6f5}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{cursor:pointer;border:0;border-radius:11px;background:var(--gold);color:#172437;font-weight:850;padding:13px 16px;font-size:14px}.btn.alt{background:#214767;color:#e7f5ff;border:1px solid #476c89}.btn:disabled{opacity:.55;cursor:wait}.btn:hover:not(:disabled){filter:brightness(1.06)}.status{border-left:3px solid var(--green);padding:12px 13px;background:#17364b;border-radius:0 9px 9px 0;color:#e0f4ef;font-size:13px;margin-top:14px;min-height:66px}.fineprint{font-size:12px;color:#a8c0d2;margin-top:16px}.roster{margin-top:13px;display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.roster-item{border:1px solid #35526d;background:#102840;border-radius:9px;padding:8px 10px;font-size:12px}.roster-item b{font-size:13px;display:block}.roster-item span{color:#afc7db}.highlight{color:#ffdf72}.counter{font-size:24px;font-weight:900;color:#ffdb71}button:focus-visible{outline:3px solid #9fe4ff;outline-offset:2px}@media(max-width:850px){.dashboard{grid-template-columns:1fr}.tabs{grid-template-columns:repeat(2,1fr)}.description{min-height:0}}@media(max-width:460px){.tabs{gap:6px}.tab{font-size:12px;min-height:65px;padding:9px}.wrap{padding:20px 10px 38px}.panel{padding:11px}.roster{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><div><div class="eyebrow">🏐 APRENDA O SISTEMA 5×1</div><h1>O laboratório do <span class="highlight">Ricardinho</span></h1><p class="intro">Uma seleção inspirada na campeã olímpica de 2004. Escolha uma das quatro situações para observar a posição de cada jogador <b>antes do saque</b> e a movimentação <b>com a bola em jogo</b>.</p></div><div class="pill">Rotação <span id="rotationBadge">1</span> de 6</div></div>
+  <nav class="tabs" aria-label="Situações do jogo">
+    <button class="tab active" data-tab="ourBefore">1 · Antes do nosso saque</button>
+    <button class="tab" data-tab="ourAfter">2 · Depois do nosso saque</button>
+    <button class="tab" data-tab="theirBefore">3 · Antes do saque adversário</button>
+    <button class="tab" data-tab="theirAfter">4 · Depois do saque adversário</button>
+  </nav>
+  <div class="dashboard">
+    <section class="panel"><div class="section-head"><h2>Quadra vista de cima</h2><span class="small">Adversário acima da rede · Nossa equipe abaixo</span></div>
+      <svg id="court" viewBox="0 0 760 640" role="img" aria-label="Quadra de vôlei com a posição dos atletas, os deslocamentos e a bola">
+        <rect x="92" y="20" width="576" height="105" rx="10" class="oppo"/><text x="380" y="58" text-anchor="middle" fill="#cbe0f5" font-size="16" font-weight="800">QUADRA ADVERSÁRIA</text><text x="380" y="85" text-anchor="middle" fill="#8db0ca" font-size="13">Origem do saque / ataque adversário</text>
+        <rect x="92" y="130" width="576" height="432" rx="5" class="surface"/><rect x="94" y="134" width="572" height="143" class="front-zone"/><rect x="94" y="280" width="572" height="279" class="back-zone"/>
+        <rect x="92" y="130" width="576" height="432" class="court-stroke"/><line x1="92" y1="278" x2="668" y2="278" class="court-stroke"/><line x1="92" y1="130" x2="668" y2="130" class="net"/>
+        <text x="380" y="121" fill="#f9faff" text-anchor="middle" font-size="16" font-weight="900">REDE</text><text x="105" y="270" fill="#593d24" font-size="13" font-weight="850">LINHA DE 3 METROS</text>
+        <text x="187" y="615" fill="#bacfe1" text-anchor="middle" font-size="15">Fundo esquerdo (5)</text><text x="382" y="615" fill="#bacfe1" text-anchor="middle" font-size="15">Fundo central (6)</text><text x="573" y="615" fill="#bacfe1" text-anchor="middle" font-size="15">Fundo direito (1)</text>
+        <path id="path-setter" class="trail"/><path id="attack1" class="attacker-arrow"/><path id="attack2" class="attacker-arrow"/><path id="attack3" class="attacker-arrow"/>
+        <g id="players"></g><g id="ball" class="ball"><circle r="13" fill="#fff" stroke="#24445f" stroke-width="2"/><path d="M -10 0 Q 0 -13 10 0 M -8 8 Q 4 2 6 -9" stroke="#ffbd42" stroke-width="3" fill="none"/></g>
+      </svg>
+      <div class="legend"><span><i class="dot" style="background:#ffd34a"></i>Ricardinho (levantador)</span><span><i class="dot" style="background:#4aabf0"></i>Atacantes</span><span><i class="dot" style="background:#ba9bff"></i>Serginho (líbero)</span><span><i class="dot" style="background:#45d7b2"></i>Seta: deslocamento para levantar</span></div>
+    </section>
+    <aside class="panel"><div class="small">LEITURA DA JOGADA</div><div class="info-title" id="scenarioTitle"></div><p class="description" id="scenarioDesc"></p><ol class="steps" id="scenarioSteps"></ol>
+      <div class="status" role="status" aria-live="polite" id="status"></div><div class="roster" id="roster"></div>
+    </aside>
+  </div>
+  <div class="controls"><button class="btn" id="advance">▶ Simular a devolução do nosso saque e a próxima rotação</button><button class="btn alt" id="reset">↺ Reiniciar no Ricardinho na posição 1</button><span class="small">Rotação atual: <strong id="rotationLabel">1</strong></span></div>
+  <p class="fineprint"><strong>Regra importante:</strong> sua equipe <em>não</em> gira quando saca e o adversário devolve a bola. Ela gira somente quando <strong>ganha uma jogada enquanto o adversário estava sacando</strong> (recupera o direito de sacar). O botão encena a devolução e, em seguida, um cenário didático abreviado: adversário conquista o saque, seu time recupera o saque e só então todos giram. As posições em jogo são exemplos táticos simplificados, não uma reconstrução de um ponto real de Atenas 2004. Trocas do líbero acontecem apenas com a bola fora de jogo.</p>
+</main>
+<script>
+(()=>{
+'use strict';
+const athletes=[
+ {id:'ric',name:'Ricardinho',role:'Levantador',shirt:17,initial:1,color:'#e2b72e'},
+ {id:'andn',name:'André Nascimento',role:'Oposto',shirt:9,initial:4,color:'#f19550'},
+ {id:'giba',name:'Giba',role:'Ponteiro',shirt:7,initial:2,color:'#4aabf0'},
+ {id:'dante',name:'Dante',role:'Ponteiro',shirt:18,initial:5,color:'#4aabf0'},
+ {id:'gusta',name:'Gustavo',role:'Central',shirt:13,initial:3,color:'#46c9ac'},
+ {id:'heller',name:'André Heller',role:'Central',shirt:4,initial:6,color:'#46c9ac'}
+];
+const positions={4:{x:197,y:208},3:{x:382,y:208},2:{x:566,y:208},5:{x:197,y:422},6:{x:382,y:422},1:{x:566,y:422}};
+const nextPos={1:6,6:5,5:4,4:3,3:2,2:1};
+const scenarios={
+ ourBefore:{title:'Antes do NOSSO saque',desc:'Quem ocupa a posição 1 vai sacar. Na primeira rotação é Ricardinho. Os outros cinco se organizam para defender após a saída do saque.',steps:['Ricardinho posiciona-se atrás da linha de fundo para sacar.','Os colegas podem se organizar para a defesa, mantendo a ordem de saque.','Quando o saque sair, Ricardinho entra na quadra e assume sua função defensiva.']},
+ ourAfter:{title:'Depois do NOSSO saque',desc:'O adversário recebe e devolve/ataca. Nossa equipe se posiciona para bloquear e defender. Ricardinho, se estiver no fundo, defende; não corre automaticamente para a rede.',steps:['O jogador da posição 1 executou o saque.','Os jogadores da frente bloqueiam; os do fundo defendem.','Se recuperarmos a bola e Ricardinho não tiver feito o primeiro toque, ele pode ir levantar.']},
+ theirBefore:{title:'Antes do saque ADVERSÁRIO',desc:'O time se prepara para a recepção, respeitando a ordem de rotação. Ricardinho na posição 1 é jogador de fundo, mesmo que esteja perto da rede na formação de recepção.',steps:['Os recebedores se preparam para o saque.','Ricardinho aguarda a batida do adversário e mantém a ordem de rotação.','O líbero já está na quadra: não entra durante a jogada.']},
+ theirAfter:{title:'Depois do saque ADVERSÁRIO',desc:'Depois da batida do saque, Ricardinho se desloca para a zona de levantamento (próxima da posição 2/3). A recepção procura colocar a bola lá.',steps:['O adversário saca; Giba, Dante ou Serginho recebe.','Ricardinho infiltra (quando está no fundo) e se prepara para o segundo toque.','Ele distribui para quem está apto a atacar, respeitando frente e fundo.']}
+};
+let rotation=0,tab='ourBefore',playing=false,ballPos=null;
+const $=id=>document.getElementById(id),players=$('players');
+function getPosition(initial){let p=initial;for(let i=0;i<rotation;i++)p=nextPos[p];return p;}
+function getRoster(){return athletes.map(a=>({...a,position:getPosition(a.initial)}));}
+function presentPlayers(){const roster=getRoster();const backCentral=roster.find(a=>a.role==='Central'&&[1,5,6].includes(a.position));return roster.map(a=>a.id===backCentral?.id?{...a,id:'serginho',name:'Serginho Santos',role:'Líbero',shirt:10,color:'#ba9bff',replacing:a.name}:a);}
+function placement(a){const p=positions[a.position];if(tab==='ourBefore'){if(a.position===1)return{x:570,y:606};return {...p};}
+if(tab==='ourAfter'){if([4,3,2].includes(a.position)){if(a.role==='Levantador')return{x:565,y:194};if(a.role==='Central')return{x:380,y:192};if(a.role==='Oposto')return{x:565,y:192};return{x:196,y:192};}if(a.role==='Levantador')return{x:570,y:446};if(a.role==='Líbero')return{x:380,y:440};if(a.role==='Ponteiro')return{x:a.position===5?195:380,y:445};return {...p};}
+if(tab==='theirBefore'){return {...p};}
+// Depois do saque adversário: setter vai levantar, os jogadores da frente se preparam para atacar.
+if(a.role==='Levantador')return{x:489,y:195};
+if([4,3,2].includes(a.position)){if(a.role==='Central')return{x:376,y:198};if(a.role==='Oposto')return{x:571,y:198};return{x:189,y:198};}
+if(a.role==='Líbero')return{x:382,y:429};if(a.position===5)return{x:199,y:430};if(a.position===6)return{x:385,y:435};return{x:575,y:437};
+}
+function paintBall(x,y,show=true){$('ball').style.transform=`translate(${x}px,${y}px)`;$('ball').classList.toggle('active',show);}
+function render(){const list=presentPlayers(),s=scenarios[tab];$('rotationBadge').textContent=rotation+1;$('rotationLabel').textContent=rotation+1;
+document.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('active',b.dataset.tab===tab);b.setAttribute('aria-pressed',String(b.dataset.tab===tab));});
+$('scenarioTitle').textContent=s.title;$('scenarioDesc').textContent=s.desc;$('scenarioSteps').innerHTML=s.steps.map((v,i)=>`<li><span class="number">${i+1}</span><span>${v}</span></li>`).join('');
+$('roster').innerHTML=list.map(a=>`<div class="roster-item"><b style="color:${a.color}">${a.name} · #${a.shirt}</b><span>${a.role} · posição ${a.position}${a.replacing?' · no lugar de '+a.replacing:''}</span></div>`).join('');
+const data=list.map(a=>({...a,xy:placement(a)}));
+// Persistem os elementos no DOM para que a transição de movimento seja animada.
+for(const a of data){let g=document.getElementById('ath-'+a.id);if(!g){g=document.createElementNS('http://www.w3.org/2000/svg','g');g.id='ath-'+a.id;g.classList.add('player');g.innerHTML='<circle r="30"/><text class="initials" y="4"></text><rect class="plate" x="-13" y="32" rx="8" width="26" height="18"/><text class="pos" y="45"></text><text class="person" y="-38"></text>';players.appendChild(g);}g.classList.toggle('setter',a.role==='Levantador');g.querySelector('circle').setAttribute('fill',a.color);g.querySelector('.initials').textContent=a.role==='Levantador'?'L':a.shirt;g.querySelector('.pos').textContent='P'+a.position;const parts=a.name.split(' ');const person=g.querySelector('.person');if(parts.length>=2){person.innerHTML=`<tspan x="0" y="-46">${parts[0]}</tspan><tspan x="0" y="-33">${parts.slice(1).join(' ')}</tspan>`;}else{person.innerHTML=`<tspan x="0" y="-40">${a.name}</tspan>`;}g.style.transform=`translate(${a.xy.x}px,${a.xy.y}px)`;}
+players.querySelectorAll('.player').forEach(g=>{if(!data.some(a=>'ath-'+a.id===g.id))g.remove();});
+const setter=data.find(a=>a.role==='Levantador');const origin=positions[setter.position];const target=setter.xy;
+const path=$('path-setter');path.setAttribute('d',`M ${origin.x} ${origin.y} Q ${origin.x+30} ${Math.round((origin.y+target.y)/2)} ${target.x} ${target.y}`);path.classList.toggle('shown',tab==='theirAfter'&&setter.position!==2&&setter.position!==3&&setter.position!==4);
+const front=data.filter(a=>[4,3,2].includes(a.position)&&a.role!=='Levantador');for(let i=1;i<=3;i++){const el=$('attack'+i),a=front[i-1];if(a){el.setAttribute('d',`M ${setter.xy.x} ${setter.xy.y} L ${a.xy.x} ${a.xy.y}`);}el.classList.toggle('shown',tab==='theirAfter'&&!!a);}
+if(!playing){if(tab==='ourBefore')paintBall(570,590,true);else if(tab==='theirBefore')paintBall(380,75,true);else if(tab==='theirAfter')paintBall(485,220,true);else paintBall(380,75,true);$('status').textContent=tab==='ourBefore'?'O saque ainda não aconteceu. O jogador da posição 1 está atrás da linha de fundo.':tab==='ourAfter'?'Saque executado: organize a defesa antes de tentar armar o ataque.':tab==='theirBefore'?'O adversário ainda não sacou. A ordem de rotação precisa ser respeitada.':'Saque executado: Ricardinho se desloca para levantar. As posições táticas são ilustrativas.';}
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function advance(){if(playing)return;playing=true;$('advance').disabled=true;$('reset').disabled=true;document.querySelectorAll('.tab').forEach(t=>t.disabled=true);
+try{tab='ourBefore';render();$('status').textContent='1/4 — Nosso sacador se prepara na posição 1.';await sleep(850);tab='ourAfter';render();$('status').textContent='2/4 — Sacamos; o adversário recebe e devolve a bola. Nosso time entra em defesa.';paintBall(380,80,true);await sleep(1150);paintBall(385,347,true);await sleep(1050);
+$('status').textContent='3/4 — EXEMPLO DIDÁTICO: o adversário vence esta jogada e passa a sacar. Ainda NÃO giramos.';await sleep(1450);tab='theirBefore';render();$('status').textContent='4/4 — O adversário saca; nosso time vence a jogada de recepção e recupera o direito de sacar.';await sleep(1450);
+rotation=(rotation+1)%6;tab='ourBefore';render();$('status').textContent=`✅ Agora sim: recuperamos o saque e giramos. Rotação ${rotation+1}: ${presentPlayers().find(a=>a.position===1).name} vai sacar. Ricardinho está na posição ${getRoster().find(a=>a.id==='ric').position}.`;
+}finally{playing=false;$('advance').disabled=false;$('reset').disabled=false;document.querySelectorAll('.tab').forEach(t=>t.disabled=false);}}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{if(playing)return;tab=b.dataset.tab;render();}));
+$('advance').addEventListener('click',advance);$('reset').addEventListener('click',()=>{if(playing)return;rotation=0;tab='ourBefore';render();});
+render();
+})();
+</script>
+</body>
+</html>
